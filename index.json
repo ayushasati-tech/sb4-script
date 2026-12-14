@@ -1,0 +1,38 @@
+[
+ {
+  "id": "en-heart",
+  "name": "English · calm, friendly · female (Heart, US)",
+  "lang": "en",
+  "file": "1SB-voice-en-heart.json"
+ },
+ {
+  "id": "en-michael",
+  "name": "English · calm, friendly · male (Michael, US)",
+  "lang": "en",
+  "file": "1SB-voice-en-michael.json"
+ },
+ {
+  "id": "en-george",
+  "name": "English · male · George",
+  "lang": "en",
+  "file": "1SB-voice-en-george.json"
+ },
+ {
+  "id": "en-emma",
+  "name": "English · female · Emma",
+  "lang": "en",
+  "file": "1SB-voice-en-emma.json"
+ },
+ {
+  "id": "hi-omega",
+  "name": "हिन्दी · पुरुष (male) · Omega",
+  "lang": "hi",
+  "file": "1SB-voice-hi-omega.json"
+ },
+ {
+  "id": "hi-alpha",
+  "name": "हिन्दी · महिला (female) · Alpha",
+  "lang": "hi",
+  "file": "1SB-voice-hi-alpha.json"
+ }
+]
