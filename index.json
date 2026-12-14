@@ -12,6 +12,12 @@
   "file": "1SB-voice-en-michael.json"
  },
  {
+  "id": "en-onyx",
+  "name": "English · bold, deep · male (Onyx, US)",
+  "lang": "en",
+  "file": "1SB-voice-en-onyx.json"
+ },
+ {
   "id": "en-george",
   "name": "English · male · George",
   "lang": "en",
@@ -28,6 +34,12 @@
   "name": "हिन्दी · पुरुष (male) · Omega",
   "lang": "hi",
   "file": "1SB-voice-hi-omega.json"
+ },
+ {
+  "id": "hi-psi",
+  "name": "हिन्दी · दमदार पुरुष (bold male) · Psi",
+  "lang": "hi",
+  "file": "1SB-voice-hi-psi.json"
  },
  {
   "id": "hi-alpha",
